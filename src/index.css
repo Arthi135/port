@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0c1e 0%, #1a1629 100%);
+  color: #e5e5e5;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: #1a1629;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #7209b7;
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #b545d9;
+}
+
+@layer components {
+  .section-title {
+    @apply text-4xl font-bold mb-12 text-center;
+  }
+
+  .glass-effect {
+    @apply bg-white bg-opacity-5 backdrop-blur-md border border-white border-opacity-10 rounded-lg;
+  }
+
+  .gradient-btn {
+    @apply bg-gradient-to-r from-primary-600 to-primary-800 hover:from-primary-700 hover:to-primary-900 transition-all duration-300;
+  }
+
+  .skill-card {
+    @apply glass-effect p-6 rounded-xl hover:bg-opacity-10 transition-all duration-300 transform hover:scale-105;
+  }
+
+  .project-card {
+    @apply glass-effect p-6 rounded-xl hover:bg-opacity-10 transition-all duration-300;
+  }
+}
