@@ -5,7 +5,7 @@ export default function Education() {
       degree: 'B.Tech in CSE',
       specialization: '',
       year: '2023 - 2027',
-      cgpa: '9.4CGPA',
+      cgpa: '8.7 CGPA',
       details: 'Focused on web development, and data structures with hands-on projects'
     },
     {
